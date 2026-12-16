@@ -1,5 +1,3 @@
-README.md
-
 # DESAFIO MEDUSA - DIO 2026 🚀
 
 ## Objetivo
